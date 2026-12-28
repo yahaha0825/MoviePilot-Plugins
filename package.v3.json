@@ -1,0 +1,16 @@
+{
+  "QbResidueGuard": {
+    "name": "下载残留清理",
+    "description": "核对 qBittorrent 全部任务、硬链接及 DriveCat 双盘记录，提供残留清单、隔离和恢复。",
+    "labels": "下载管理,残留清理,DriveCat",
+    "version": "0.1.0",
+    "icon": "Qbittorrent_A.png",
+    "author": "yahaha0825",
+    "level": 2,
+    "system_version": ">=3.3.10,<4",
+    "release": false,
+    "history": {
+      "v0.1.0": "初版。默认只读，支持定时扫描、双盘记录核对、手动或自动隔离及延迟清理。"
+    }
+  }
+}
