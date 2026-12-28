@@ -1,0 +1,14 @@
+[Unit]
+Description=DriveCat upload status for MoviePilot QbResidueGuard
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -IB /opt/qbresidueguard/drivecat_snapshot.py
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateNetwork=yes
+PrivateTmp=yes
+ReadOnlyPaths=/appdata/drivecat/data
+ReadWritePaths=/appdata/moviepilot/config
+UMask=0077
